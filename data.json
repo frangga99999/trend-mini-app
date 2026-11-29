@@ -1,68 +1,23 @@
 {
   "data": {
-    "updated_at": "2026-11-27T19:29:30+07:00",
+    "updated_at": "2026-11-29T15:16:56+07:00",
     "summary_title": "Ringkasan Tren Hari Ini",
-    "summary": "Laporan harian terakhir tercatat: 9 tren dalam trend memory. Kategori dominan: AI/SaaS/E-commerce Global & ID. Tren yang berulang (indikasi tren sejati): belum ada.",
+    "summary": "Laporan harian terakhir tercatat: 10 tren dalam trend memory. Kategori dominan: AI/SaaS/E-commerce Global & ID. Tren yang berulang (indikasi tren sejati): belum ada.",
     "top3": [],
     "insights": [],
     "regions": [
       {
         "region": "Indonesia vs Global",
-        "trend": "- **🇮🇩 Indonesia vs global:** Di global, vendor SaaS mengejar agent yang bisa menjalankan tugas dan model layanan berbasis hasil. Di Indonesia, celah yang lebih dekat adalah bantu seller menyatukan an",
+        "trend": "- **Indonesia vs global:** Di Indonesia, kebutuhan dekatnya adalah memahami laba setelah promo serta urusan marketplace; uji harga dan kemudahan pakai dengan seller lokal. Secara global, AI agent lebi",
         "signal": null,
         "opportunity": null,
         "sources": []
       }
     ],
-    "products": [
-      {
-        "title": "🥇 **Administrasi pajak dan laba seller marketplace",
-        "score": null,
-        "target": null,
-        "problem": "PPh 22 dan berbagai biaya membuat seller perlu tahu berapa uang bersih yang benar-benar tersisa. 🔥 **9/10 — baru**",
-        "solution": null,
-        "mvp": null,
-        "monetization": null,
-        "validation": null,
-        "sources": []
-      },
-      {
-        "title": "Kalkulator laba bersih seller",
-        "score": null,
-        "target": null,
-        "problem": "Menghitung harga pokok, diskon, biaya marketplace, iklan, dan pajak dalam satu ringkasan. Dibutuhkan seller kecil-menengah; sekarang banyak yang mengandalkan spreadsheet atau hitung manual. Mulai seba",
-        "solution": null,
-        "mvp": "** rendah jika dibuat sendiri. **Potensi kasar:** ratusan ribu hingga beberapa juta rupiah per bulan jika ada puluhan pelanggan berbayar; estimasi, bu",
-        "monetization": null,
-        "validation": null,
-        "sources": []
-      },
-      {
-        "title": "Jasa rapikan administrasi marketplace",
-        "score": null,
-        "target": null,
-        "problem": "Membantu seller cek dokumen, memahami status pengecualian pajak, dan merapikan laporan transaksi; bukan memberi nasihat pajak resmi. Seller sekarang biasanya mengurus sendiri atau minta bantuan akunta",
-        "solution": null,
-        "mvp": "** rendah, tapi perlu ketelitian dan batas layanan yang jelas. **Potensi kasar:** beberapa klien rutin bisa memberi pendapatan sampingan jutaan rupiah",
-        "monetization": null,
-        "validation": "VALIDATE FIRST",
-        "sources": []
-      },
-      {
-        "title": "Laporan penjualan otomatis lintas kanal",
-        "score": null,
-        "target": null,
-        "problem": "Mengurangi salin-tempel pesanan dan rekonsiliasi manual untuk seller multikanal. Mulai dari unggah ekspor CSV dan hasilkan ringkasan mingguan; uang dari langganan atau biaya setup. **Biaya mulai:** re",
-        "solution": null,
-        "mvp": "** rendah-menengah jika membangun integrasi. **Potensi kasar:** dari nol hingga beberapa juta rupiah per bulan saat awal, sangat bergantung pada kemud",
-        "monetization": null,
-        "validation": null,
-        "sources": []
-      }
-    ],
+    "products": [],
     "memory": {
       "stats": {
-        "total": 9,
+        "total": 10,
         "dominant": "AI/SaaS/E-commerce Global & ID",
         "repeating": []
       },
@@ -147,6 +102,15 @@
           "stage": "STABIL",
           "region": null,
           "product": "FACT Marketing.co.id, DJP, Deloitte; OBSERVED YouTube soal hitung margin dan Reddit terindeks soal pembukuan/inventory spreadsheet; Reddit live, Threads, dan X terbatas karena Firecrawl mati/blokir | NAIK/NAIK/STABIL"
+        },
+        {
+          "trend": "Black Friday AS mencetak US$13,1 miliar belanja online (+11,1%) dan trafik rujukan dari AI ke toko naik 100% dengan konversi 68% lebih tinggi (Adobe), sehingga muncul kebutuhan baru: bikin produk muncul di jawaban AI. Di Indonesia 39% warga kota sudah pakai AI untuk belanja dan sekitar 24% konsumen Asia Tenggara pakai ChatGPT/Gemini untuk cari produk, jadi celahnya masih terbuka. Harbolnas 10-16 Des tinggal 11 hari: margin dikunci lewat 25 Nov, retur 11.11 ikut dinilai di syarat campaign, peninjauan retur maksimal 2 hari. Beban administrasi seller tetap: PPh 22 marketplace jalan 1 Nov, insentif 50% biaya admin butuh toko terverifikasi 100% produk lokal dan pengajuan manual. Pendanaan benih RI anjlok 92% (DailySocial/Tracxn), jadi kompetisi produk bootstrap justru longgar.",
+          "category": "AI shopping visibility/Harbolnas/Administrasi seller Global dan ID",
+          "date": "2026-11-29",
+          "score": null,
+          "stage": "STABIL",
+          "region": null,
+          "product": "FACT Adobe via NY Post 28 Nov, Super Seller/Remarketing, Shopee Seller Education, DailySocial-Tracxn, Katadata/Visa; OBSERVED blog GEO lokal (Rumahweb, Hashmeta) dan statistik AI receptionist; Reddit, Threads, X, Firecrawl GAGAL diakses | NAIK/baru/STABIL"
         }
       ]
     }
