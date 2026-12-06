@@ -1,23 +1,74 @@
 {
   "data": {
-    "updated_at": "2026-11-29T15:16:56+07:00",
+    "updated_at": "2026-12-06T09:02:31+07:00",
     "summary_title": "Ringkasan Tren Hari Ini",
-    "summary": "Laporan harian terakhir tercatat: 10 tren dalam trend memory. Kategori dominan: AI/SaaS/E-commerce Global & ID. Tren yang berulang (indikasi tren sejati): belum ada.",
-    "top3": [],
-    "insights": [],
-    "regions": [
+    "summary": "Laporan harian terakhir tercatat: 11 tren dalam trend memory. Kategori dominan: AI/SaaS/E-commerce Global & ID. Tren yang berulang (indikasi tren sejati): belum ada.",
+    "top3": [
       {
-        "region": "Indonesia vs Global",
-        "trend": "- **Indonesia vs global:** Di Indonesia, kebutuhan dekatnya adalah memahami laba setelah promo serta urusan marketplace; uji harga dan kemudahan pakai dengan seller lokal. Secara global, AI agent lebi",
-        "signal": null,
-        "opportunity": null,
+        "title": "AI asisten bisnis kecil",
+        "score": "9",
+        "momentum": "NAIK",
+        "global": null,
+        "indonesia": null,
+        "opportunity": "AI bantu auto-balas chat sama analisa penjualan makin sering muncul. 🔥 9/10 (NAIK, FACT: CNBC/Reddit)",
+        "sources": []
+      },
+      {
+        "title": "Jasa digital untuk UMKM",
+        "score": "8",
+        "momentum": "NAIK",
+        "global": null,
+        "indonesia": null,
+        "opportunity": "Banyak UMKM Indonesia ngeluh operasional (stok, admin) ribet & capek sendiri. 🔥 8/10 (NAIK, OBSERVED: Reddit/Threads)",
+        "sources": []
+      },
+      {
+        "title": "Monetisasi skill lewat micro",
+        "score": "8",
+        "momentum": "STABIL",
+        "global": null,
+        "indonesia": null,
+        "opportunity": "course/kelas online — Pebisnis kecil dan kreator beralih ngajarin skill spesifik (jualan, desain, sosial media) via kelas mini berbayar. 🔥 8/10 (STABIL, FACT: YouTube/Threads)",
         "sources": []
       }
     ],
+    "insights": [
+      {
+        "title": "AI asisten bisnis kecil",
+        "what": "AI bantu auto-balas chat sama analisa penjualan makin sering muncul. 🔥 9/10 (NAIK, FACT: CNBC/Reddit)",
+        "pain": null,
+        "target": null,
+        "existing": null,
+        "opportunity": "AI bantu auto-balas chat sama analisa penjualan makin sering muncul. 🔥 9/10 (NAIK, FACT: CNBC/Reddit)",
+        "opportunity_score": "9",
+        "sources": null
+      },
+      {
+        "title": "Jasa digital untuk UMKM",
+        "what": "Banyak UMKM Indonesia ngeluh operasional (stok, admin) ribet & capek sendiri. 🔥 8/10 (NAIK, OBSERVED: Reddit/Threads)",
+        "pain": null,
+        "target": null,
+        "existing": null,
+        "opportunity": "Banyak UMKM Indonesia ngeluh operasional (stok, admin) ribet & capek sendiri. 🔥 8/10 (NAIK, OBSERVED: Reddit/Threads)",
+        "opportunity_score": "8",
+        "sources": null
+      },
+      {
+        "title": "Monetisasi skill lewat micro",
+        "what": "course/kelas online — Pebisnis kecil dan kreator beralih ngajarin skill spesifik (jualan, desain, sosial media) via kelas mini berbayar. 🔥 8/10 (STABIL, FACT: YouTube/Threads)",
+        "pain": null,
+        "target": null,
+        "existing": null,
+        "opportunity": "course/kelas online — Pebisnis kecil dan kreator beralih ngajarin skill spesifik (jualan, desain, sosial media) via kelas mini berbayar. 🔥 8/10 (STABIL, FACT: YouTube/Threads)",
+        "opportunity_score": "8",
+        "sources": null
+      }
+    ],
+    "regions": [],
     "products": [],
     "memory": {
       "stats": {
-        "total": 10,
+        "total": 11,
         "dominant": "AI/SaaS/E-commerce Global & ID",
         "repeating": []
       },
@@ -111,6 +162,15 @@
           "stage": "STABIL",
           "region": null,
           "product": "FACT Adobe via NY Post 28 Nov, Super Seller/Remarketing, Shopee Seller Education, DailySocial-Tracxn, Katadata/Visa; OBSERVED blog GEO lokal (Rumahweb, Hashmeta) dan statistik AI receptionist; Reddit, Threads, X, Firecrawl GAGAL diakses | NAIK/baru/STABIL"
+        },
+        {
+          "trend": "Harbolnas 10-16 Des tinggal 4 hari sehingga kebutuhan hitung margin, stok, packing, CS, dan evaluasi retur masuk fase mendesak. Riwayat transaksi QRIS disiapkan BI sebagai acuan kelayakan kredit UMKM; merchant QRIS sekitar 51,31 juta dan transaksi Oktober tumbuh 70,95% YoY menurut BI via Kontan, membuka peluang rapikan catatan arus kas agar UMKM lebih siap mengajukan pembiayaan. AI shopping global tetap naik: Adobe melaporkan rujukan AI ke retail naik lebih dari 150% YoY, tetapi pasar Indonesia lebih sensitif harga dan butuh jasa praktis, bukan perangkat mahal.",
+          "category": "Harbolnas/QRIS credit readiness/AI shopping visibility Global dan ID",
+          "date": "2026-12-06",
+          "score": null,
+          "stage": "NAIK",
+          "region": null,
+          "product": "FACT BI via CNBC/Kontan, Adobe/Marketplace.org, Shopee Seller Education; OBSERVED YouTube menyorot diskon melebihi margin dan kesiapan stok; Threads dan Reddit menghasilkan halaman tanpa post, X hanya snippet, Firecrawl mati | NAIK/baru/NAIK"
         }
       ]
     }
