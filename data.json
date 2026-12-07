@@ -1,74 +1,57 @@
 {
   "data": {
-    "updated_at": "2026-12-06T09:02:31+07:00",
+    "updated_at": "2026-12-07T13:06:10+07:00",
     "summary_title": "Ringkasan Tren Hari Ini",
-    "summary": "Laporan harian terakhir tercatat: 11 tren dalam trend memory. Kategori dominan: AI/SaaS/E-commerce Global & ID. Tren yang berulang (indikasi tren sejati): belum ada.",
-    "top3": [
+    "summary": "Laporan harian terakhir tercatat: 12 tren dalam trend memory. Kategori dominan: AI/SaaS/E-commerce Global & ID. Tren yang berulang (indikasi tren sejati): belum ada.",
+    "top3": [],
+    "insights": [],
+    "regions": [
       {
-        "title": "AI asisten bisnis kecil",
-        "score": "9",
-        "momentum": "NAIK",
-        "global": null,
-        "indonesia": null,
-        "opportunity": "AI bantu auto-balas chat sama analisa penjualan makin sering muncul. 🔥 9/10 (NAIK, FACT: CNBC/Reddit)",
-        "sources": []
-      },
-      {
-        "title": "Jasa digital untuk UMKM",
-        "score": "8",
-        "momentum": "NAIK",
-        "global": null,
-        "indonesia": null,
-        "opportunity": "Banyak UMKM Indonesia ngeluh operasional (stok, admin) ribet & capek sendiri. 🔥 8/10 (NAIK, OBSERVED: Reddit/Threads)",
-        "sources": []
-      },
-      {
-        "title": "Monetisasi skill lewat micro",
-        "score": "8",
-        "momentum": "STABIL",
-        "global": null,
-        "indonesia": null,
-        "opportunity": "course/kelas online — Pebisnis kecil dan kreator beralih ngajarin skill spesifik (jualan, desain, sosial media) via kelas mini berbayar. 🔥 8/10 (STABIL, FACT: YouTube/Threads)",
+        "region": "Indonesia vs Global",
+        "trend": "**Indonesia vs global:** Di Indonesia, peluang dekatnya layanan murah yang membantu seller melewati musim promo dan merapikan catatan transaksi. Di pasar AS, bisnis mulai menguji cara agar produk muda",
+        "signal": null,
+        "opportunity": null,
         "sources": []
       }
     ],
-    "insights": [
+    "products": [
       {
-        "title": "AI asisten bisnis kecil",
-        "what": "AI bantu auto-balas chat sama analisa penjualan makin sering muncul. 🔥 9/10 (NAIK, FACT: CNBC/Reddit)",
-        "pain": null,
-        "target": null,
-        "existing": null,
-        "opportunity": "AI bantu auto-balas chat sama analisa penjualan makin sering muncul. 🔥 9/10 (NAIK, FACT: CNBC/Reddit)",
-        "opportunity_score": "9",
-        "sources": null
+        "title": "Kalkulator untung Harbolnas",
+        "score": null,
+        "target": "nya seller marketplace kecil; sekarang banyak yang menghitung manual. Mulai dari lembar kerja dan konsultasi singkat. Uang masuk dari biaya setup atau",
+        "problem": "Menghitung sisa untung setelah diskon, biaya platform, iklan, kemasan, dan retur. Targetnya seller marketplace kecil; sekarang banyak yang menghitung manual. Mulai dari lembar kerja dan konsultasi sin",
+        "solution": null,
+        "mvp": "PERKIRAAN Rp0–1 juta. Penghasilan: PERKIRAAN Rp500 ribu–Rp5 juta/bulan** bila mendapat beberapa klien, bukan jaminan. **",
+        "monetization": null,
+        "validation": null,
+        "sources": []
       },
       {
-        "title": "Jasa digital untuk UMKM",
-        "what": "Banyak UMKM Indonesia ngeluh operasional (stok, admin) ribet & capek sendiri. 🔥 8/10 (NAIK, OBSERVED: Reddit/Threads)",
-        "pain": null,
-        "target": null,
-        "existing": null,
-        "opportunity": "Banyak UMKM Indonesia ngeluh operasional (stok, admin) ribet & capek sendiri. 🔥 8/10 (NAIK, OBSERVED: Reddit/Threads)",
-        "opportunity_score": "8",
-        "sources": null
+        "title": "Rapikan catatan QRIS untuk pengajuan kredit",
+        "score": null,
+        "target": "nya merchant QRIS yang pembukuannya berantakan; sekarang catatan sering tersebar di aplikasi dan buku manual. Jual jasa beres-beres data dan laporan b",
+        "problem": "Membantu warung dan UMKM mengumpulkan laporan transaksi, pemasukan, serta bukti usaha. Targetnya merchant QRIS yang pembukuannya berantakan; sekarang catatan sering tersebar di aplikasi dan buku manua",
+        "solution": null,
+        "mvp": "PERKIRAAN Rp0–2 juta. Penghasilan: PERKIRAAN Rp1–6 juta/bulan** dengan beberapa klien berbayar. **",
+        "monetization": null,
+        "validation": null,
+        "sources": []
       },
       {
-        "title": "Monetisasi skill lewat micro",
-        "what": "course/kelas online — Pebisnis kecil dan kreator beralih ngajarin skill spesifik (jualan, desain, sosial media) via kelas mini berbayar. 🔥 8/10 (STABIL, FACT: YouTube/Threads)",
-        "pain": null,
-        "target": null,
-        "existing": null,
-        "opportunity": "course/kelas online — Pebisnis kecil dan kreator beralih ngajarin skill spesifik (jualan, desain, sosial media) via kelas mini berbayar. 🔥 8/10 (STABIL, FACT: YouTube/Threads)",
-        "opportunity_score": "8",
-        "sources": null
+        "title": "Bantu produk ditemukan lewat AI",
+        "score": null,
+        "target": "toko online berbahasa Inggris atau berjualan lintas negara; di Indonesia manfaatnya belum terukur. Jual audit dan perbaikan halaman, jangan menjanjika",
+        "problem": "Rapikan informasi produk, FAQ, dan halaman toko supaya mudah dipahami mesin pencari dan asisten AI. Target toko online berbahasa Inggris atau berjualan lintas negara; di Indonesia manfaatnya belum ter",
+        "solution": null,
+        "mvp": "PERKIRAAN Rp0–3 juta. Penghasilan: PERKIRAAN Rp1–10 juta/bulan** bergantung klien. **",
+        "monetization": null,
+        "validation": null,
+        "sources": []
       }
     ],
-    "regions": [],
-    "products": [],
     "memory": {
       "stats": {
-        "total": 11,
+        "total": 12,
         "dominant": "AI/SaaS/E-commerce Global & ID",
         "repeating": []
       },
@@ -171,6 +154,15 @@
           "stage": "NAIK",
           "region": null,
           "product": "FACT BI via CNBC/Kontan, Adobe/Marketplace.org, Shopee Seller Education; OBSERVED YouTube menyorot diskon melebihi margin dan kesiapan stok; Threads dan Reddit menghasilkan halaman tanpa post, X hanya snippet, Firecrawl mati | NAIK/baru/NAIK"
+        },
+        {
+          "trend": "Harbolnas resmi diluncurkan 4 Des (10-16 Des, target Rp40 triliun, +5-10% dari Rp36,4 triliun 2025) dan untuk pertama kali memperluas promo ke jasa: OTA, transportasi/ride-hailing, hiburan digital dan gim, dengan 1.200+ pelaku usaha terdaftar. Sinyal terkuat hari ini justru sisi permintaan: idEA menyebut daya beli tertekan memunculkan lipstick effect, konsumen pindah ke fashion dan personal care murah (parfum pria +306% dalam 3 tahun, merek lokal dominan, plus produk bayi dan kopi tumbuh), sementara seller aksesori gadget mengaku omzet 2026 hanya ~50% dari tahun lalu karena HPP impor naik dan harga tak bisa dinaikkan. Kepercayaan ke platform juga terguncang: 217 seller TikTok Shop-Tokopedia dengan saldo tertahan total Rp24 miliar, SLA bisa 90+90 hari (sampai 6 bulan), plus denda KPPU Rp15 miliar. Deadline kepatuhan mengejar: pengusaha omzet di atas Rp4,8 miliar wajib dikukuhkan PKP paling lambat akhir tahun buku (31 Des 2026). AI agent enterprise global tetap naik (BCG: hampir 50% perusahaan di Applied AI Index 2026 sudah dapat nilai dari AI), tapi di Indonesia hambatannya daya beli, bukan teknologi.",
+          "category": "Daya beli/lipstick effect, Harbolnas jasa, saldo seller, PKP deadline, AI agent global",
+          "date": "2026-12-07",
+          "score": null,
+          "stage": "NAIK",
+          "region": null,
+          "product": "FACT Kemendag 4 Des, ANTARA/CNBC 4 Des, idEA via Suara 5 Des, Monitor Indonesia 6 Des (KPPU/217 seller), DDTC/alatpajak (PKP Rp4,8 M), BCG via snippet; OBSERVED YouTube seller soal hitung margin dan PKP, LinkedIn post LAKSA AI agent UMKM (OpenClaw Agenthon UI 2026); Reddit live 403 blokir, Threads hanya halaman JS tanpa teks, X dan Firecrawl (localhost:3002) mati | NAIK/baru/NAIK"
         }
       ]
     }
