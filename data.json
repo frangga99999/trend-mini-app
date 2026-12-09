@@ -1,14 +1,73 @@
 {
   "data": {
-    "updated_at": "2026-12-07T13:06:10+07:00",
+    "updated_at": "2026-12-09T09:53:57+07:00",
     "summary_title": "Ringkasan Tren Hari Ini",
-    "summary": "Laporan harian terakhir tercatat: 12 tren dalam trend memory. Kategori dominan: AI/SaaS/E-commerce Global & ID. Tren yang berulang (indikasi tren sejati): belum ada.",
-    "top3": [],
-    "insights": [],
+    "summary": "Laporan harian terakhir tercatat: 13 tren dalam trend memory. Kategori dominan: AI/SaaS/E-commerce Global & ID. Tren yang berulang (indikasi tren sejati): belum ada.",
+    "top3": [
+      {
+        "title": "Dompet konsumen menciut, belanja turun kelas",
+        "score": "9",
+        "momentum": "NAIK",
+        "global": null,
+        "indonesia": null,
+        "opportunity": "Bukan berhenti belanja, tapi turun ke produk murah; parfum pria justru meledak +306% dalam 3 tahun dan dikuasai merek lokal. 🔥 9/10 · **NAIK**",
+        "sources": []
+      },
+      {
+        "title": "Harbolnas 10",
+        "score": "8",
+        "momentum": "NAIK",
+        "global": null,
+        "indonesia": null,
+        "opportunity": "16 Des + pertama kali masuk sektor jasa** — Tahun ini bukan cuma barang: travel, transportasi, sampai gim ikut promo; 1.200+ pelaku usaha terdaftar. 🔥 8/10 · **NAIK**",
+        "sources": []
+      },
+      {
+        "title": "Uang seller nyangkut di platform",
+        "score": "8",
+        "momentum": "BARU",
+        "global": null,
+        "indonesia": null,
+        "opportunity": "217 seller TikTok Shop-Tokopedia saldonya ditahan total Rp24 miliar, aturannya bisa nunggu sampai 6 bulan. Kepercayaan seller lagi digoyang. 🔥 8/10 · **BARU**",
+        "sources": []
+      }
+    ],
+    "insights": [
+      {
+        "title": "Dompet konsumen menciut, belanja turun kelas",
+        "what": "Bukan berhenti belanja, tapi turun ke produk murah; parfum pria justru meledak +306% dalam 3 tahun dan dikuasai merek lokal. 🔥 9/10 · **NAIK**",
+        "pain": null,
+        "target": null,
+        "existing": null,
+        "opportunity": "Bukan berhenti belanja, tapi turun ke produk murah; parfum pria justru meledak +306% dalam 3 tahun dan dikuasai merek lokal. 🔥 9/10 · **NAIK**",
+        "opportunity_score": "9",
+        "sources": null
+      },
+      {
+        "title": "Harbolnas 10",
+        "what": "16 Des + pertama kali masuk sektor jasa** — Tahun ini bukan cuma barang: travel, transportasi, sampai gim ikut promo; 1.200+ pelaku usaha terdaftar. 🔥 8/10 · **NAIK**",
+        "pain": null,
+        "target": null,
+        "existing": null,
+        "opportunity": "16 Des + pertama kali masuk sektor jasa** — Tahun ini bukan cuma barang: travel, transportasi, sampai gim ikut promo; 1.200+ pelaku usaha terdaftar. 🔥 8/10 · **NAIK**",
+        "opportunity_score": "8",
+        "sources": null
+      },
+      {
+        "title": "Uang seller nyangkut di platform",
+        "what": "217 seller TikTok Shop-Tokopedia saldonya ditahan total Rp24 miliar, aturannya bisa nunggu sampai 6 bulan. Kepercayaan seller lagi digoyang. 🔥 8/10 · **BARU**",
+        "pain": null,
+        "target": null,
+        "existing": null,
+        "opportunity": "217 seller TikTok Shop-Tokopedia saldonya ditahan total Rp24 miliar, aturannya bisa nunggu sampai 6 bulan. Kepercayaan seller lagi digoyang. 🔥 8/10 · **BARU**",
+        "opportunity_score": "8",
+        "sources": null
+      }
+    ],
     "regions": [
       {
         "region": "Indonesia vs Global",
-        "trend": "**Indonesia vs global:** Di Indonesia, peluang dekatnya layanan murah yang membantu seller melewati musim promo dan merapikan catatan transaksi. Di pasar AS, bisnis mulai menguji cara agar produk muda",
+        "trend": "**🌏 Indonesia vs Global (singkat):**",
         "signal": null,
         "opportunity": null,
         "sources": []
@@ -16,34 +75,45 @@
     ],
     "products": [
       {
-        "title": "Kalkulator untung Harbolnas",
+        "title": "Omzet anjlok, biaya naik, harga tak bisa dinaikkan.** Seorang penjual aksesori gadget (Hendrix) bilang omzet Okt",
         "score": null,
-        "target": "nya seller marketplace kecil; sekarang banyak yang menghitung manual. Mulai dari lembar kerja dan konsultasi singkat. Uang masuk dari biaya setup atau",
-        "problem": "Menghitung sisa untung setelah diskon, biaya platform, iklan, kemasan, dan retur. Targetnya seller marketplace kecil; sekarang banyak yang menghitung manual. Mulai dari lembar kerja dan konsultasi sin",
+        "target": null,
+        "problem": "Nov 2026 cuma ~50% dari tahun lalu, padahal HPP impor naik gara-gara rupiah melemah. *FACT — CNBC Indonesia, 4 Des 2026.*",
         "solution": null,
-        "mvp": "PERKIRAAN Rp0–1 juta. Penghasilan: PERKIRAAN Rp500 ribu–Rp5 juta/bulan** bila mendapat beberapa klien, bukan jaminan. **",
+        "mvp": null,
         "monetization": null,
         "validation": null,
         "sources": []
       },
       {
-        "title": "Rapikan catatan QRIS untuk pengajuan kredit",
+        "title": "Seller nggak tahu laba aslinya.** Banyak yang hitung margin tanpa memasukkan biaya iklan internal dan komisi afiliator, lalu kaget saldo akhir bulan nggak cocok. *OBSERVED",
         "score": null,
-        "target": "nya merchant QRIS yang pembukuannya berantakan; sekarang catatan sering tersebar di aplikasi dan buku manual. Jual jasa beres-beres data dan laporan b",
-        "problem": "Membantu warung dan UMKM mengumpulkan laporan transaksi, pemasukan, serta bukti usaha. Targetnya merchant QRIS yang pembukuannya berantakan; sekarang catatan sering tersebar di aplikasi dan buku manua",
+        "target": null,
+        "problem": "artikel praktisi marketplace, Nov 2026.*",
         "solution": null,
-        "mvp": "PERKIRAAN Rp0–2 juta. Penghasilan: PERKIRAAN Rp1–6 juta/bulan** dengan beberapa klien berbayar. **",
+        "mvp": null,
         "monetization": null,
         "validation": null,
         "sources": []
       },
       {
-        "title": "Bantu produk ditemukan lewat AI",
+        "title": "Rekap potongan & klaim insentif biaya layanan 50%.** Pengajuannya masih manual (lewat kanal pemerintah) dan syaratnya ribet. Produk",
         "score": null,
-        "target": "toko online berbahasa Inggris atau berjualan lintas negara; di Indonesia manfaatnya belum terukur. Jual audit dan perbaikan halaman, jangan menjanjika",
-        "problem": "Rapikan informasi produk, FAQ, dan halaman toko supaya mudah dipahami mesin pencari dan asisten AI. Target toko online berbahasa Inggris atau berjualan lintas negara; di Indonesia manfaatnya belum ter",
+        "target": null,
+        "problem": "checklist otomatis \"toko kamu sudah memenuhi syarat belum\" + reminder berkala. Ini kerjaan membosankan yang jelas bikin duit kembali ke seller.",
         "solution": null,
-        "mvp": "PERKIRAAN Rp0–3 juta. Penghasilan: PERKIRAAN Rp1–10 juta/bulan** bergantung klien. **",
+        "mvp": null,
+        "monetization": null,
+        "validation": null,
+        "sources": []
+      },
+      {
+        "title": "https",
+        "score": null,
+        "target": null,
+        "problem": "//www.cnbcindonesia.com/tech/20261204173906-37-791265/pedagang-e-commerce-curhat-jualan-tak-laku-pendapatan-anjlok-parah",
+        "solution": null,
+        "mvp": null,
         "monetization": null,
         "validation": null,
         "sources": []
@@ -51,7 +121,7 @@
     ],
     "memory": {
       "stats": {
-        "total": 12,
+        "total": 13,
         "dominant": "AI/SaaS/E-commerce Global & ID",
         "repeating": []
       },
@@ -163,6 +233,15 @@
           "stage": "NAIK",
           "region": null,
           "product": "FACT Kemendag 4 Des, ANTARA/CNBC 4 Des, idEA via Suara 5 Des, Monitor Indonesia 6 Des (KPPU/217 seller), DDTC/alatpajak (PKP Rp4,8 M), BCG via snippet; OBSERVED YouTube seller soal hitung margin dan PKP, LinkedIn post LAKSA AI agent UMKM (OpenClaw Agenthon UI 2026); Reddit live 403 blokir, Threads hanya halaman JS tanpa teks, X dan Firecrawl (localhost:3002) mati | NAIK/baru/NAIK"
+        },
+        {
+          "trend": "Harbolnas 10-16 Des tinggal sehari (target Rp40 triliun vs Rp36,4 triliun 2026 lalu, 1.200 pelaku usaha, tema \"Pilih Lokal untuk Nusantara\", diperluas ke jasa) tetapi keluhan potongan berlapis makin keras: biaya admin Shopee 2,5-10% untuk Non-Star + biaya pemrosesan Rp1.250 per transaksi selesai + batas biaya layanan Gratis Ongkir XTRA Rp60.000/unit normal dan Rp80.000/unit ukuran khusus sejak 1 Des 2026 + PPh 22 marketplace + iklan harian yang naik. UMKM disebut masuk survival mode (Telisa Aulia Falianty, Guru Besar FEB UI, Katadata 8 Des): harga bahan baku naik, permintaan melemah, akses kredit bank menyempit sehingga kredit digital jadi modal kerja (laporan Kredivo-LD FEB UI: porsi kredit produktif 54,3%, 96,9% peminjam segmen usaha mikro, 40,6% dapat akses kredit formal pertama), sementara pemerintah justru melarang pinjol untuk belanja Harbolnas dan menaikkan plafon kredit UMKM. Baru: Marketplace Merah Putih digodok Danantara + Kementerian UMKM berbasis transformasi PaDi UMKM, diklaim berbiaya platform lebih ringan. Threads: banyak permintaan cari UMKM lokal per area yang bisa pesan hari itu juga (Surabaya, Cikampek, Sidoarjo, Jogja, Karawang), seller mutualan dan berharap terhindar dari orderan fiktif, tag jualanonline ramai \"bye-bye marketplace, admin mencekik\". Global: agen AI masuk alur kerja inti (Atlassian 8 Des, Salesforce-OpenAI CRM di ChatGPT 5 Des, Claris FileMaker 7 Des, ACTAVA Agent Cloud 8 Des) dan model harga bergeser ke konsumsi/outcome.",
+          "category": "Beban seller e-commerce/UMKM survival & kredit digital/Marketplace Merah Putih/AI agent global",
+          "date": "2026-12-09",
+          "score": null,
+          "stage": "BARU",
+          "region": null,
+          "product": "FACT Kompasiana 4 Des (angka ketentuan Shopee), Katadata 8 Des via BaBe, Katadata 3 Des (Merah Putih), Kontan 8 Des, headline Bisnis.com 7 Des, Google News RSS; OBSERVED Threads tag umkm & jualanonline (live via reader), snippet TikTok seller (etalase kosong, holiday mode, komisi turun), Reddit 403 blokir, X terbatas, Firecrawl localhost:3002 mati | NAIK/NAIK/baru"
         }
       ]
     }
